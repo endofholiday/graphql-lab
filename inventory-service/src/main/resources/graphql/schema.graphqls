@@ -1,0 +1,13 @@
+type Inventory {
+    productId: ID!
+    quantity: Int!
+    available: Boolean!
+}
+
+type Query {
+    inventory(productId: ID!): Inventory
+}
+
+type Mutation {
+    updateInventory(productId: ID!, quantity: Int!): Inventory!
+}

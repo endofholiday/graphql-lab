@@ -1,6 +1,10 @@
 server:
   port: 8080
 
+services:
+  inventory:
+    url: http://localhost:8081/graphql
+
 spring:
   application:
     name: product-service

@@ -4,6 +4,13 @@ type Product {
     description: String
     price: Float!
     category: String!
+    inventory: InventoryInfo
+}
+
+type InventoryInfo {
+    productId: ID!
+    quantity: Int!
+    available: Boolean!
 }
 
 type Query {

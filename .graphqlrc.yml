@@ -1,0 +1,6 @@
+projects:
+  product:
+    schema: product-service/src/main/resources/graphql/**/*.graphqls
+
+  inventory:
+    schema: inventory-service/src/main/resources/graphql/**/*.graphqls

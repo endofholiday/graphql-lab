@@ -20,6 +20,7 @@
     <modules>
         <module>product-service</module>
         <module>inventory-service</module>
+        <module>api-tests</module>
     </modules>
 
     <properties>

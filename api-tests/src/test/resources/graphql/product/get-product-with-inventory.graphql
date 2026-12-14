@@ -1,0 +1,12 @@
+query GetProductWithInventory($id: ID!) {
+    product(id: $id) {
+        id
+        name
+        price
+        inventory {
+            productId
+            quantity
+            available
+        }
+    }
+}

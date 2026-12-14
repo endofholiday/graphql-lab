@@ -1,0 +1,7 @@
+mutation UpdateInventory($productId: ID!, $quantity: Int!) {
+    updateInventory(productId: $productId, quantity: $quantity) {
+        productId
+        quantity
+        available
+    }
+}

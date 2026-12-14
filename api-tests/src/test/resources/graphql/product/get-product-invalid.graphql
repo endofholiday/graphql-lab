@@ -1,0 +1,7 @@
+query GetProductInvalid($id: ID!) {
+    product(id: $id) {
+        id
+        name
+        invalidField
+    }
+}

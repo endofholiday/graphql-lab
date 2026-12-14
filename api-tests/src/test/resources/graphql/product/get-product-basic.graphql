@@ -1,0 +1,6 @@
+query GetProductBasic($id: ID!) {
+    product(id: $id) {
+        id
+        name
+    }
+}

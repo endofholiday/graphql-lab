@@ -1,0 +1,9 @@
+mutation AddProduct($input: ProductInput!) {
+    addProduct(input: $input) {
+        id
+        name
+        description
+        price
+        category
+    }
+}
